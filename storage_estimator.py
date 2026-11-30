@@ -1,3 +1,5 @@
+#-------------------STORAGE ESTIMATOR--------------
+#--------------------------------------------------
 # Taking inputs of number of files from the user.
 numberoffiles=int(input("Enter the number of files:"))
 averagesizemb=float(input("Enter the average file size in mb:"))
