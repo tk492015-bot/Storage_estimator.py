@@ -9,6 +9,7 @@ total_gb=total_mb/1024
 print("------------Task1-----------------")
 print("Total size of mb",total_mb)
 print("Total size in gb",total_gb)
+print("Total size in GB (main calculation):", total_gb)
 
 # ------------Task2-----------------
 student_name=("Muhammad Talha Saud Khan")
